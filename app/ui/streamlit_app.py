@@ -1,6 +1,6 @@
 import streamlit as st
 import yaml, json
-from ..core.settings import Settings
+from app.core.settings import Settings
 from app.core.llm_adapter import LLMAdapter
 from app.core.memory import Transcript
 from app.core.interviewer import Interviewer
