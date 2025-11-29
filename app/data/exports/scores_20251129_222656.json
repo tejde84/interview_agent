@@ -1,0 +1,63 @@
+{
+  "interview_id": "se_technical_v1",
+  "sections": [
+    {
+      "id": "system_design",
+      "title": "System Design",
+      "questions": [
+        {
+          "id": "q_sd_api",
+          "prompt": "Design a rate-limited public API for image uploads at scale.",
+          "answer": "I\u2019d design with load balancers, object storage, and rate limiting middleware.",
+          "score": {
+            "overall": 1,
+            "criteria": [
+              {
+                "label": "Clarity",
+                "score": 1,
+                "rationale": "Answer was clear enough."
+              },
+              {
+                "label": "Depth",
+                "score": 1,
+                "rationale": "Some trade-offs mentioned."
+              }
+            ],
+            "evidence": "I\u2019d design with load balancers, object storage, and rate limiting middleware...."
+          }
+        }
+      ]
+    },
+    {
+      "id": "algo",
+      "title": "Algorithms",
+      "questions": [
+        {
+          "id": "q_algo_lru",
+          "prompt": "Explain how you'd implement an LRU cache and its complexity.",
+          "answer": "I'd use a hashmap + doubly linked list. O(1) for get/put.",
+          "score": {
+            "overall": 3,
+            "criteria": [
+              {
+                "label": "Clarity",
+                "score": 3,
+                "rationale": "Answer was clear enough."
+              },
+              {
+                "label": "Depth",
+                "score": 2,
+                "rationale": "Some trade-offs mentioned."
+              }
+            ],
+            "evidence": "I'd use a hashmap + doubly linked list. O(1) for get/put...."
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "overall_avg": 2.0,
+    "recommendation": "Do not proceed"
+  }
+}
