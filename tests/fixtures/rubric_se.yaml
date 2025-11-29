@@ -1,0 +1,44 @@
+rb_sd:
+  id: "rb_sd"
+  criteria:
+    - label: "Architecture clarity"
+      description: "Clear components, data flow, and separation of concerns"
+      weight: 0.4
+      levels:
+        "1": "Vague or incomplete"
+        "3": "Reasonably structured"
+        "5": "Well-articulated and modular"
+    - label: "Trade-offs"
+      description: "Addresses consistency, availability, latency, and cost"
+      weight: 0.3
+      levels:
+        "1": "No trade-offs discussed"
+        "3": "Some trade-offs mentioned"
+        "5": "Deep analysis with justification"
+    - label: "Reliability"
+      description: "Mentions SLOs, monitoring, and fault tolerance"
+      weight: 0.3
+      levels:
+        "1": "Missing or unclear"
+        "3": "Basic reliability features"
+        "5": "Robust and measurable reliability plan"
+  scoring_scale: [1, 3, 5]
+
+rb_algo:
+  id: "rb_algo"
+  criteria:
+    - label: "Data structure choice"
+      description: "Correct and efficient structure for the problem"
+      weight: 0.5
+      levels:
+        "1": "Incorrect or inefficient"
+        "3": "Acceptable but suboptimal"
+        "5": "Optimal and well-justified"
+    - label: "Complexity analysis"
+      description: "Time and space complexity explained"
+      weight: 0.5
+      levels:
+        "1": "Missing or incorrect"
+        "3": "Correct but shallow"
+        "5": "Insightful and well-explained"
+  scoring_scale: [1, 3, 5]

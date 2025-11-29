@@ -1,0 +1,68 @@
+{
+  "interview_id": "se_technical_v1",
+  "sections": [
+    {
+      "id": "system_design",
+      "title": "System Design",
+      "questions": [
+        {
+          "id": "q_sd_api",
+          "prompt": "Design a rate-limited public API for image uploads at scale.",
+          "answer": "I'd use load balancers, object storage, and middleware for rate limiting.",
+          "score": {
+            "overall": 3,
+            "criteria": [
+              {
+                "label": "Architecture clarity",
+                "score": 3,
+                "rationale": "Components were reasonably structured."
+              },
+              {
+                "label": "Trade-offs",
+                "score": 3,
+                "rationale": "Mentioned latency and cost briefly."
+              },
+              {
+                "label": "Reliability",
+                "score": 3,
+                "rationale": "SLOs and monitoring were mentioned."
+              }
+            ],
+            "evidence": "I'd use load balancers, object storage..."
+          }
+        }
+      ]
+    },
+    {
+      "id": "algo",
+      "title": "Algorithms",
+      "questions": [
+        {
+          "id": "q_algo_lru",
+          "prompt": "Explain how you'd implement an LRU cache and its complexity.",
+          "answer": "I'd use a hashmap and doubly linked list for O(1) get/put.",
+          "score": {
+            "overall": 5,
+            "criteria": [
+              {
+                "label": "Data structure choice",
+                "score": 5,
+                "rationale": "Optimal structure selected."
+              },
+              {
+                "label": "Complexity analysis",
+                "score": 5,
+                "rationale": "Explained time and space clearly."
+              }
+            ],
+            "evidence": "I'd use a hashmap and doubly linked list..."
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "overall_avg": 4.0,
+    "recommendation": "Proceed to next round"
+  }
+}

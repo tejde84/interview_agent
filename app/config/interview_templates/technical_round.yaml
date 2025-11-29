@@ -1,0 +1,25 @@
+interview:
+  id: "se_technical_v1"
+  duration_min: 45
+  sections:
+    - id: "system_design"
+      title: "System Design"
+      questions:
+        - id: "q_sd_api"
+          prompt: "Design a rate-limited public API for image uploads at scale."
+          intent: "Assess architecture trade-offs and reliability."
+          timebox_sec: 420
+          followups:
+            - "What bottlenecks appear at 10x traffic?"
+            - "How would you instrument SLOs and alerts?"
+          rubric_id: "rb_sd"
+    - id: "algo"
+      title: "Algorithms"
+      questions:
+        - id: "q_algo_lru"
+          prompt: "Explain how you'd implement an LRU cache and its complexity."
+          intent: "Assess data structures and complexity analysis."
+          timebox_sec: 300
+          followups:
+            - "Where does contention arise in concurrent access?"
+          rubric_id: "rb_algo"

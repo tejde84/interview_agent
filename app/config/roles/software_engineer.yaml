@@ -1,0 +1,10 @@
+role: "Software Engineer"
+summary: "Backend-focused SE with API design and scalability experience."
+competencies:
+  - "System design"
+  - "Algorithmic thinking"
+  - "Code quality & testing"
+  - "Communication"
+guidelines:
+  tone: "professional, probing, fair"
+  followup_strategy: "Ask for trade-offs, edge cases, and metrics"

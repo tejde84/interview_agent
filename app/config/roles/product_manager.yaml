@@ -1,0 +1,10 @@
+role: "Product Manager"
+summary: "Product Manager role focusing on strategy, prioritization, and stakeholder communication."
+competencies:
+  - "Product vision"
+  - "Prioritization"
+  - "Stakeholder management"
+  - "Analytical thinking"
+guidelines:
+  tone: "strategic, probing, collaborative"
+  followup_strategy: "Ask for trade-offs, metrics, and user impact"

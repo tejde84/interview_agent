@@ -1,0 +1,7 @@
+{
+  "name": "Alex Kim",
+  "email": "alex@example.com",
+  "years_experience": 5,
+  "skills": ["Python", "APIs", "SQL"],
+  "notes": "Interested in backend engineering roles."
+}

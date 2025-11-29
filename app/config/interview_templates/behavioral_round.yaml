@@ -1,0 +1,21 @@
+interview:
+  id: "behavioral_v1"
+  duration_min: 30
+  sections:
+    - id: "behavioral"
+      title: "Behavioral Questions"
+      questions:
+        - id: "q_team_conflict"
+          prompt: "Tell me about a time you had a conflict in a team. How did you resolve it?"
+          intent: "Assess conflict resolution and communication."
+          timebox_sec: 300
+          followups:
+            - "What did you learn from that experience?"
+          rubric_id: "rb_behavioral"
+        - id: "q_failure"
+          prompt: "Describe a time you failed at something important. What did you do afterward?"
+          intent: "Assess resilience and learning mindset."
+          timebox_sec: 300
+          followups:
+            - "How did you prevent similar issues later?"
+          rubric_id: "rb_behavioral"

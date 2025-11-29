@@ -1,0 +1,10 @@
+role: "Behavioral General"
+summary: "General behavioral interview focusing on communication, teamwork, and resilience."
+competencies:
+  - "Communication"
+  - "Teamwork"
+  - "Resilience"
+  - "Learning mindset"
+guidelines:
+  tone: "empathetic, professional"
+  followup_strategy: "Probe for STAR (Situation, Task, Action, Result) details"

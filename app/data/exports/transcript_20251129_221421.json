@@ -1,0 +1,34 @@
+[
+  {
+    "ts": 1764434661.190833,
+    "role": "agent",
+    "content": "Question: Design a rate-limited public API for image uploads at scale.\nIntent: Assess architecture trade-offs and reliability.\nCandidate: Alex Kim (5 yrs)\nSkills: Python, APIs, SQL\nRespond within 420 seconds of content equivalence.\n",
+    "meta": {
+      "question_id": "q_sd_api"
+    }
+  },
+  {
+    "ts": 1764434661.1908407,
+    "role": "candidate",
+    "content": "I\u2019d design with load balancers, object storage, and rate limiting middleware.",
+    "meta": {
+      "question_id": "q_sd_api"
+    }
+  },
+  {
+    "ts": 1764434661.1909096,
+    "role": "agent",
+    "content": "Question: Explain how you'd implement an LRU cache and its complexity.\nIntent: Assess data structures and complexity analysis.\nCandidate: Alex Kim (5 yrs)\nSkills: Python, APIs, SQL\nRespond within 300 seconds of content equivalence.\n",
+    "meta": {
+      "question_id": "q_algo_lru"
+    }
+  },
+  {
+    "ts": 1764434661.190913,
+    "role": "candidate",
+    "content": "I'd use a hashmap + doubly linked list. O(1) for get/put.",
+    "meta": {
+      "question_id": "q_algo_lru"
+    }
+  }
+]
